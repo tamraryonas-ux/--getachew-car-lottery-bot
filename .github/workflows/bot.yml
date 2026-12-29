@@ -28,7 +28,7 @@ jobs:
         run: python bot.py
 
       - name: Commit updated state.json
-        if: always()
+        if: ${{ always() }}
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
